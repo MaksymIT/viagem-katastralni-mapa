@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #ffffff;
+    padding: 18px 24px;
+    border-bottom: 1px solid #dddddd;
+}
+
+h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+#map {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+}
+
+.leaflet-popup-content {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.leaflet-popup-content strong {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
